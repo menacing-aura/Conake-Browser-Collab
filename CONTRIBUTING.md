@@ -4,17 +4,17 @@ Thanks for checking out Conake Browser.
 
 This repository is the public collaboration hub. The main application source is private, so access is granted only when a task actually requires it.
 
-## Before asking for source access
+## Start with a submission, not a pull request
 
-Please open an issue and introduce yourself first.
+For first contact, **do not fork the browser and do not open a pull request**.
 
-Include:
+Use one of the structured GitHub forms:
 
-- GitHub username
-- Languages/frameworks you use
-- Relevant projects, if any
-- What area interests you
-- Rough experience level
+- [Apply to collaborate](https://github.com/menacing-aura/Conake-Browser-Collab/issues/new?template=collab-application.yml)
+- [Submit a project or feature idea](https://github.com/menacing-aura/Conake-Browser-Collab/issues/new?template=project-idea.yml)
+- [Report a reproducible bug](https://github.com/menacing-aura/Conake-Browser-Collab/issues/new?template=bug-report.yml)
+
+The application form collects the information needed for review without publishing a private studio email address. New GitHub submissions can also trigger the repository owner's normal GitHub notification email, depending on GitHub notification settings.
 
 ## First-task rule
 
@@ -22,26 +22,28 @@ New collaborators start with one small, clearly defined task.
 
 Good first tasks are:
 
-- A reproducible bug fix
-- A regression test
-- A small UI improvement
-- Performance investigation
-- Documentation
-- Platform testing
+- a reproducible bug fix
+- a regression test
+- a small UI improvement
+- performance investigation
+- documentation
+- platform testing
 
 The goal is to make sure the workflow works for both sides before increasing access or responsibility.
 
-## Branch workflow
+## After you are accepted
 
-If you receive access to the private source repository:
+If you receive a scoped task and access to private source:
 
 1. Do not develop directly on `core`.
 2. Create a feature branch.
 3. Keep the change focused on one task.
 4. Run the relevant tests.
-5. Open a pull request into `core`.
+5. Open a pull request into `core` for the **code change**.
 6. Explain what changed and how you tested it.
 7. Wait for review before merging.
+
+Pull requests are for reviewing code after a task is assigned. They are not the application system.
 
 Example branch names:
 
@@ -55,11 +57,11 @@ Example branch names:
 Never request, share, or commit:
 
 - GitHub passwords
-- Personal access tokens
+- personal access tokens
 - API keys
 - Cloudflare credentials
-- Signing keys
-- Private account credentials
+- signing keys
+- private account credentials
 
 Secrets do not belong in source code, screenshots, issues, pull requests, or chat logs.
 
@@ -77,4 +79,4 @@ Accepted contributors keep their Git commit attribution and may be recognized in
 
 Keep technical discussion focused and respectful. Critique code, not people. Avoid destructive changes, hidden behavior, credential collection, or code intended to weaken user security.
 
-Small, reviewable PRs beat giant mystery commits.
+Small, reviewable changes beat giant mystery commits.

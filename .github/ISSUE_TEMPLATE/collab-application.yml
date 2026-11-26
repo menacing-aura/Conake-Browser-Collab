@@ -1,0 +1,82 @@
+name: "⚡ Conake Collab Application"
+description: "Apply for a scoped Conake Browser collaboration mission."
+title: "[COLLAB APPLICATION] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        # Enter the Conake Collab queue
+        This is the application system. You do **not** need to open a pull request or request private source access first.
+        Do not include passwords, API keys, private tokens, recovery codes, or other secrets.
+  - type: input
+    id: github
+    attributes:
+      label: GitHub username
+      placeholder: "@your-handle"
+    validations:
+      required: true
+  - type: dropdown
+    id: lane
+    attributes:
+      label: Collaboration lane
+      options:
+        - Browser / Electron engineering
+        - Frontend / UI / UX
+        - Testing / QA
+        - Performance / profiling
+        - Extensions / browser APIs
+        - Documentation
+        - Chromebook / Linux / platform testing
+        - Beginner / first contribution
+    validations:
+      required: true
+  - type: textarea
+    id: stack
+    attributes:
+      label: Skills and tools
+      description: Languages, frameworks, browsers, platforms, design tools, testing tools, or other useful experience.
+      placeholder: "JavaScript, Electron, CSS, Playwright..."
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Experience level
+      options:
+        - Beginner
+        - Learning / early projects
+        - Intermediate
+        - Advanced
+        - Professional
+    validations:
+      required: true
+  - type: textarea
+    id: projects
+    attributes:
+      label: Relevant projects or links
+      description: GitHub repos, portfolio links, shipped apps, design work, or anything else useful. Public links only.
+      placeholder: "https://github.com/..."
+  - type: textarea
+    id: mission
+    attributes:
+      label: What do you want to work on?
+      description: Pick a small first mission or describe the kind of problem you want to help solve.
+      placeholder: "I want to test Chromebook builds and write reproducible reports..."
+    validations:
+      required: true
+  - type: input
+    id: availability
+    attributes:
+      label: Rough availability
+      placeholder: "Example: a few hours on weekends"
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Before submitting
+      options:
+        - label: I understand that the current collaboration model is voluntary unless a separate written agreement says otherwise.
+          required: true
+        - label: I will not post passwords, tokens, private keys, credentials, or other secrets.
+          required: true
+        - label: I understand private source access is only granted when a scoped task requires it.
+          required: true

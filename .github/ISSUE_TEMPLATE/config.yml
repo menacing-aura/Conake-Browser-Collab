@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "💬 Conake Discord"
+    url: "https://discord.gg/BMcST6NaZS"
+    about: "Community chat, quick questions, feedback and release discussion."
+  - name: "🌐 Conake Collab Site"
+    url: "https://menacing-aura.github.io/Conake-Browser-Collab/"
+    about: "Open the visual collaboration portal and choose a submission path."

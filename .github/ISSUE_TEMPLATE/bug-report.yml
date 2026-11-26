@@ -1,0 +1,59 @@
+name: "🐛 Bug Report"
+description: "Report a reproducible problem with Conake Browser or the collaboration experience."
+title: "[BUG] "
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - Conake Browser
+        - Installer / download
+        - Chromebook / Linux
+        - Extension system
+        - New Tab / UI
+        - .conake service
+        - Conake Collab site
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or page
+      placeholder: "v0.x.x or https://..."
+  - type: input
+    id: system
+    attributes:
+      label: Device / operating system
+      placeholder: "Linux Mint 22, Windows 11, Chromebook..."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open...
+        2. Click...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What actually happened?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots, logs, or public links
+      description: Remove tokens, email addresses, account IDs, and other private information before posting.

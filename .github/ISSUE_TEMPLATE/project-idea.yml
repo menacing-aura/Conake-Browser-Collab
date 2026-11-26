@@ -1,0 +1,53 @@
+name: "🌌 Project / Feature Submission"
+description: "Pitch a Conake Browser feature, experiment, design direction, or community project."
+title: "[IDEA] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        # Submit an idea
+        Keep it focused enough that another human can understand what success looks like.
+  - type: input
+    id: summary
+    attributes:
+      label: One-line idea
+      placeholder: "A tab sleep dashboard with clear memory savings"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      placeholder: "Users cannot see which tabs are consuming memory..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed experience
+      description: Explain what the user should see or be able to do.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Browser core
+        - New Tab / UI
+        - Performance
+        - Extensions
+        - Privacy / controls
+        - .conake ecosystem
+        - Accounts / profiles
+        - AI experiment
+        - Platform support
+        - Community / creator tools
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References or mockups
+      description: Public links only. Do not include private credentials or files.

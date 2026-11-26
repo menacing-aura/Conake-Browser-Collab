@@ -24,9 +24,10 @@
 <br/><br/>
 
 <a href="https://github.com/menacing-aura/Conake-Browser/releases"><kbd>　⬇ DOWNLOAD CONAKE　</kbd></a>
-<a href="https://github.com/menacing-aura/Conake-Browser-Collab/issues"><kbd>　🎯 QUEST BOARD　</kbd></a>
+<a href="https://menacing-aura.github.io/Conake-Browser-Collab/"><kbd>　🌌 OPEN COLLAB SITE　</kbd></a>
+<a href="https://github.com/menacing-aura/Conake-Browser-Collab/issues/new?template=collab-application.yml"><kbd>　⚡ APPLY TO COLLAB　</kbd></a>
 <a href="https://discord.gg/BMcST6NaZS"><kbd>　💬 DISCORD　</kbd></a>
-<a href="CONTRIBUTING.md"><kbd>　⚔ JOIN THE CREW　</kbd></a>
+<a href="CONTRIBUTING.md"><kbd>　⚔ CONTRIBUTOR GUIDE　</kbd></a>
 
 <br/><br/>
 
@@ -508,7 +509,7 @@ platform/chromebook-check
 
 ### QUEST FLOW
 
-`PICK TASK` → `BRANCH` → `BUILD` → `TEST` → `PR` → `REVIEW` → `MERGE` → **LEVEL UP**
+`SUBMIT` → `REVIEW` → `MISSION` → `BRANCH` → `BUILD` → `TEST` → `CODE REVIEW` → **LEVEL UP**
 
 </div>
 
@@ -526,11 +527,11 @@ platform/chromebook-check
 └────────┬─────────┘
          ▼
 ┌──────────────────┐
-│   PULL REQUEST   │
+│   SUBMISSION     │
 └────────┬─────────┘
          ▼
 ┌──────────────────┐
-│ REVIEW + TESTING │
+│ REVIEW + MISSION │
 └────────┬─────────┘
          ▼
 ┌──────────────────┐
@@ -570,21 +571,28 @@ Never request, send, screenshot, paste or commit:
 
 # 📡 ARC 10 // SEND YOUR SIGNAL
 
-To join, open an **Issue** and include:
+To join, use the **Conake Collab Application** form. No fork, no first-contact pull request, no guessing what information to include.
+
+The form asks for:
 
 - GitHub username
 - languages / frameworks you know
 - experience level
 - relevant projects, if any
 - browser / Electron / web / platform experience
-- what type of Conake mission sounds interesting
+- the kind of Conake mission you want
+- availability and any links you want reviewed
+
+Applications become structured GitHub submissions so they are easy to review and track. GitHub notifications can deliver new submissions to the repository owner's notification email without publishing a private contact address on this page.
 
 <div align="center">
 
-[![Quest Board](https://img.shields.io/badge/QUEST_BOARD-OPEN_AN_ISSUE-f43f5e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/menacing-aura/Conake-Browser-Collab/issues)
+[![Apply](https://img.shields.io/badge/APPLY-COLLAB_FORM-f43f5e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/menacing-aura/Conake-Browser-Collab/issues/new?template=collab-application.yml)
+[![Collab Site](https://img.shields.io/badge/COLLAB-OPEN_SITE-7c3aed?style=for-the-badge&logo=githubpages&logoColor=white)](https://menacing-aura.github.io/Conake-Browser-Collab/)
+[![Submit Idea](https://img.shields.io/badge/IDEA-SUBMIT_FORM-06b6d4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/menacing-aura/Conake-Browser-Collab/issues/new?template=project-idea.yml)
+[![Report Bug](https://img.shields.io/badge/BUG-REPORT_FORM-f59e0b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/menacing-aura/Conake-Browser-Collab/issues/new?template=bug-report.yml)
 [![Discord](https://img.shields.io/badge/DISCORD-JOIN_SERVER-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/BMcST6NaZS)
-[![Email](https://img.shields.io/badge/EMAIL-COLLAB_CONTACT-e11d48?style=for-the-badge&logo=gmail&logoColor=white)](mailto:godscripters@gmail.com)
-[![Studios](https://img.shields.io/badge/CONAKE-STUDIOS-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://conake.com/)
+[![Studios](https://img.shields.io/badge/CONAKE-STUDIOS-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white)](https://conake.com/)
 
 </div>
 
